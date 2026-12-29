@@ -89,7 +89,7 @@ To use the web application (assuming it was deployed correctly in the web-server
 >
 > Should the user decide to go for `--run_mode normal`, HyPE supports the following sources of annotation
 
-<img src="images/02_settings_source.png" />
+<img src="images/02_settings_source.png" width="450" />
 
 1. Specify your background gene list and your sub-set gene list
 
@@ -127,5 +127,5 @@ To use the web application (assuming it was deployed correctly in the web-server
 
 8. The API results include an extended description of the over-represented domains as well as direct links to the literature associated to said domains.
 
-<img src="images/08_api_output.png" width="450" />
+<img src="images/08_api_output.png" />
 
