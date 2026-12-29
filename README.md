@@ -11,7 +11,7 @@ There are readily available tools for gene enrichment analysis based on gene ont
 
 Here we present HyPE (Hypergeometric Protein-domain Enrichment), a simple tool for performing genome-wide analysis of enrichment (or purification) of domains using the output of interproscan.
 
-This is the repository for the web version of HyPE which can be readily deployed in a local server (see [deployment](deploy.md) for more details)
+This is the repository for the web version of HyPE which can be readily deployed in a local server (see [deployment](deployment.md) for more details)
 
 The use of protein domains offers some advantages over the use of gene ontologies, to name a few:
 
