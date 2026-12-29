@@ -67,8 +67,8 @@ To use the web application (assuming it was deployed correctly in the web-server
 |Integrated domains|On|Aggregates multiple domain sources into *IPR* accession numbers|`--run_mode`|Bypasses the annotation source option|
 |e-value|1×10<sup>-3</sup>|Keeps only domains with e-value equal or lower than this|`--e_value`|Only affects the value of [`n`](#principle)|
 |Filter by|q-value|Indicates whether to use the q-value or the p-value for filtering |`--crit`|Filtering by p-value is not recommended, use at your own risk|
-|p-value cutoff|0.05|If the filtering criterium is p-value, only keep domains that are over-represented with p-values lower than this cutoff |`--p_value`|Filtering by p-value is not recommended, use at your own risk|
-|q-value cutoff|0.05|If the filtering criterium is q-value, only keep domains that are over-represented with q-values lower than this cutoff |`--q_value`||
+|p-value cutoff|0.05|If the filtering criterion is p-value, only keep domains that are over-represented with p-values lower than this cutoff |`--p_value`|Filtering by p-value is not recommended, use at your own risk|
+|q-value cutoff|0.05|If the filtering criterion is q-value, only keep domains that are over-represented with q-values lower than this cutoff |`--q_value`||
 
 > Notes on annotation sources
 >
