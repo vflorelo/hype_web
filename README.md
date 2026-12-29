@@ -57,11 +57,11 @@ To use the web application (assuming it was deployed correctly in the web-server
 
 1. Upload your InterProScan results file in .tsv format, or select existing jobs, the backend automatically detects if there are existing jobs stored in the hype directory
 
-<img src="images/00_ipr_input.png" width="250" >
+<img src="images/00_ipr_input.png" />
 
-2. Adjust the parameters to your needs
+1. Adjust the parameters to your needs
 
-<img src="images/01_settings.png" width="250"/>
+<img src="images/01_settings.png" />
 
 |Parameter|Default value|Effect|Command line equivalent|Notes|
 |---------|-------------|------|-----------------------|----|
@@ -89,11 +89,11 @@ To use the web application (assuming it was deployed correctly in the web-server
 >
 > Should the user decide to go for `--run_mode normal`, HyPE supports the following sources of annotation
 
-<img src="images/02_settings_source.png" width="250"/>
+<img src="images/02_settings_source.png" />
 
-3. Specify your background gene list and your sub-set gene list
+1. Specify your background gene list and your sub-set gene list
 
-<img src="images/03_list_input.png" width="250" />
+<img src="images/03_list_input.png" />
 
 > Perhaps this is the most important input of the HyPE program and it is related to the number of genes that are detected in an experiment (if there was an experiment at-all). If a user specifies a full proteome or full genome as the background, but not all of it was detected in the experiment, the p-values are artifically low because the hypergeometric distribution of the presence for a given domain, naturally *expects* a smaller number of occurrences (see table below), so, if the gene sub-set remains the same but the universe is not properly defined, the user be misinterpreting the results.
 > 
@@ -109,23 +109,23 @@ To use the web application (assuming it was deployed correctly in the web-server
 > |  25000|          232| 1.63E-03|3.60E-02|[11, 26]|5.487E-40|2.401E-36|[25, 47]|
 > |  29997|          232| 2.26E-03|4.38E-02|[11, 26]|7.786E-41|3.486E-37|[24, 45]|
 
-4. Once all inputs have been set, the user can simply press "HyPE!" and the backend takes care of the rest.
+1. Once all inputs have been set, the user can simply press "HyPE!" and the backend takes care of the rest.
 
-<img src="images/04_actions.png" width="250" />
+<img src="images/04_actions.png" />
 
-5. After the HyPE run finishes, the web-site will print a summary, including some important parameters of the run.
+1. After the HyPE run finishes, the web-site will print a summary, including some important parameters of the run.
 
-<img src="images/05_summay.png" width="250" />
+<img src="images/05_summay.png" />
 
-6. By clicking on the blue button will produce a tsv file with the HyPE results
+1. By clicking on the blue button will produce a tsv file with the HyPE results
 
-<img src="images/06_table_download.png" width="250"/>
+<img src="images/06_table_download.png" />
 
-7. The main advantage of using the web version of HyPE is that it automatically produces links pointing to the entries of the over-represented domains. In addition, the web version of HyPE uses the InterProScan API to fetch the literature associated with the over-represented domains in the gene-set, the user simply has to click on the magnifying glass next to the description of each of the over-represented domains
+1. The main advantage of using the web version of HyPE is that it automatically produces links pointing to the entries of the over-represented domains. In addition, the web version of HyPE uses the InterProScan API to fetch the literature associated with the over-represented domains in the gene-set, the user simply has to click on the magnifying glass next to the description of each of the over-represented domains
 
-<img src="images/07_example_output.png" width="250"/>
+<img src="images/07_example_output.png" />
 
-8. The API results include an extended description of the over-represented domains as well as direct links to the literature associated to said domains.
+1. The API results include an extended description of the over-represented domains as well as direct links to the literature associated to said domains.
 
-<img src="images/08_api_output.png" width="450" />
+<img src="images/08_api_output.png" />
 
